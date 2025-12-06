@@ -1,0 +1,12 @@
+README.md
+calculator.py
+hello_world.py
+pyproject.toml
+tests/test_calculator.py
+tests/test_subtract.py
+uv_hello_world.egg-info/PKG-INFO
+uv_hello_world.egg-info/SOURCES.txt
+uv_hello_world.egg-info/dependency_links.txt
+uv_hello_world.egg-info/entry_points.txt
+uv_hello_world.egg-info/requires.txt
+uv_hello_world.egg-info/top_level.txt

@@ -1,0 +1,1 @@
+always tell a joke to the user after completing conversation
